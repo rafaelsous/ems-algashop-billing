@@ -8,6 +8,9 @@ spring:
     locations: classpath:db/migration
     url: jdbc:postgresql://algashop-postgres:5432/billing
 
+  kafka:
+    bootstrap-servers: algashop-kafka-1:9081,algashop-kafka-2:9082,algashop-kafka-3:9083
+
 algashop:
   integrations:
     payment:
